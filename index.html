@@ -1,329 +1,193 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>NTHU Lester Liou</title>
-  <meta content="Lester Liou is a Ph.D. student in Power Mechanical Engineering at National Tsing Hua University, researching artificial intelligence and robotics." name="description">
-  <meta content="" name="keywords">
-
-  <!-- Favicons -->
-  <link href="assets/img/new_logo.png" rel="icon">
-  <link href="assets/img/new_logo.png" rel="new_logo">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lester Liou, a Ph.D. student at National Tsing Hua University studying robot perception, teleoperation, and human–robot collaboration.">
+  <title>Lester Liou | Robotics Research</title>
+  <link rel="icon" href="assets/img/portfolio-favicon.png">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <script src="assets/js/portfolio.js" defer></script>
 </head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<body class="index-page">
-
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <div class="profile-img">
-      <img src="assets/img/headshot.jpg" alt="" class="img-fluid rounded-circle">
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="#top" aria-label="Lester Liou, home">
+        <img class="brand-logo" src="assets/img/portfolio-favicon.png" width="35" height="35" alt="">
+        <span>Lester Liou</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+      </nav>
+      <a class="header-contact" href="#contact">Contact</a>
     </div>
-
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <!-- Uncomment the line below if you also wish to use an image logo -->
-      <!-- <img src="assets/img/new_logo.png" alt=""> -->
-      <h1 class="sitename text-center">劉軒愷<br>Lester Liou</h1>
-    </a>
-
-    <div class="social-links text-center">
-      <a href="https://www.facebook.com/profile.php?id=100000416735226" class="facebook"><i class="bi bi-facebook"></i></a>
-      <a href="https://www.instagram.com/lester_liou" class="instagram"><i class="bi bi-instagram"></i></a>
-      <a href="https://github.com/LesterLiou" class="github"><i class="bi bi-github"></i></a>
-    </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#publications"><i class="bi bi-journal-text navicon"></i> Conference Papers</a></li>
-        <li><a href="#achievements"><i class="bi bi-trophy navicon"></i> Other Achievements</a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-      </ul>
-    </nav>
-
   </header>
 
-  <main class="main">
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background">
-
-      <img src="assets/img/background.jpg" alt="" data-aos="fade-in" class="">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h2>Lester Liou</h2>
-        <p> I'm <span class="typed" data-typed-items="Ph.D. Student, Programmer, Engineer, Filmmaker, Photographer">Ph.D. Student</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker hero-kicker"><span lang="zh-Hant">劉軒愷</span> <span class="byline">Hsuan-Kai Liou</span></p>
+        <h1 id="hero-title"><span>Lester</span> <span>Liou<span class="hero-period" aria-hidden="true">.</span></span></h1>
+        <p class="hero-role">Ph.D. student</p>
+        <p class="hero-intro">I study robot perception, teleoperation, and human–robot collaboration in the Human-Robot Cooperation Lab at National Tsing Hua University.</p>
+        <div class="hero-actions">
+          <a class="button" href="https://www.instagram.com/lester_liou" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a class="button" href="https://github.com/LesterLiou" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <button class="button" type="button" disabled>LinkedIn</button>
+          <a class="button" href="https://hrc-pme.github.io/" target="_blank" rel="noopener noreferrer">Visit lab website</a>
+        </div>
       </div>
+    </section>
 
-    </section><!-- /Hero Section -->
-
-    <!-- About Section -->
-    <section id="about" class="about section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>About</h2>
-
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4">
-            <img src="assets/img/headshot.jpg" class="img-fluid" alt="">
-          </div>
-          <div class="col-lg-8 content">
-            <h2 style="font-size: 36px; border-bottom: 3px solid #000;">Programmer &amp; Filmmaker</h2>
-
-              <p><br>I am Lester Liou, a researcher dedicated to the fields of Artificial Intelligence and Mechatronic Information, currently pursuing a Ph.D. in the Department of Power Mechanical Engineering at National Tsing Hua University.
-           <br>I am proficient in engineering software such as Python, Matlab, and AutoCAD. I have participated in the Taiwan Instrument Research Institute's Tool Vision Recognition project and the university's Smart Baseball Pitcher and Image Recognition project, focusing on machine learning and human-robot collaboration technologies.
-          <br>I have a strong passion for film art and aquascaping. I enjoy creating short films, particularly art films that address social issues. In aquascaping, I take pleasure in designing freshwater fish and plant tanks.
-            </p><br>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>6 Oct 2001</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+886 979 675 618</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Taichung, Taiwan</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>25</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Education:</strong> <span>Ph.D. student</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>Lesterliou@gmail.com</span></li>
-                </ul>
-              </div>
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <div class="about-profile">
+          <h2 id="about-title">About</h2>
+          <img class="portrait" src="assets/img/portfolio-portrait.webp" width="288" height="288" alt="Lester Liou wearing a red sweatshirt." loading="lazy">
+          <p>I’m pursuing a Ph.D. in Power Mechanical Engineering at National Tsing Hua University, specializing in Artificial Intelligence and Mechano-Informatics. At the Human-Robot Cooperation Lab, I study robot perception and teleoperation. I’m especially interested in how robots can learn manipulation skills from human demonstrations and sensory feedback.</p>
+          <p>Outside the lab, I make short films. I also enjoy photography and designing freshwater aquascapes with aquatic plants and fish.</p>
+        </div>
+        <div class="about-details">
+          <h3>Education &amp; experience</h3>
+          <dl class="history">
+            <div>
+              <dt>2025–present</dt>
+              <dd><strong>Ph.D. student, Power Mechanical Engineering</strong><span>National Tsing Hua University</span></dd>
             </div>
-            <p class="py-3">
-
-            </p>
-          </div>
-        </div>
-
-      </div>
-
-    </section><!-- /About Section -->
-
-
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills section light-background">
-
-
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Professional Skills</h2>
-         <div class="skills-container">
-
-    <div class="skill-item">
-      <i class="bi bi-laptop"></i>
-      <h2>Programming</h2>
-      <p>ROS2, Python</p>
-    </div>
-
-    <div class="skill-item">
-      <i class="bi bi-gear"></i>
-      <h2>Engineering Program</h2>
-      <p>Inventor, AutoCAD </p>
-    </div>
-
-    <div class="skill-item">
-      <i class="bi bi-film"></i>
-      <h2>Filming</h2>
-      <p>DaVinci</p>
-    </div>
-  </div>
-
-      </div><!-- End Section Title -->
-
-    </section><!-- /Skills Section -->
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Resume</h2>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="row">
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Ph.D. Student in Power Mechanical Engineering, specializing in Artificial Intelligence &amp; Mechano-Informatics</h4>
-              <h5>Present</h5>
-              <p><em>National Tsing Hua University, Hsinchu, TW.</em></p>
-
-            </div><!-- Edn Resume Item -->
-
-            <div class="resume-item">
-              <h4>Bachelor of Power Mechanical Engineering, specializing in Electrical and Control Systems</h4>
-              <h5>2021 - 2025</h5>
-              <p><em>National Tsing Hua University, Hsinchu, TW.</em></p>
-            </div><!-- Edn Resume Item -->
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Intern at Taiwan Instrument Research Institute</h4>
-              <h5>2024.7 - 2024.9</h5>
-              <p><em> TIRI, Hsinchu, TW</em></p>
-            </div><!-- Edn Resume Item -->
-
-            <div class="resume-item">
-              <h4>Baseball Batting Training System Integrating Virtual Pitcher Imagery</h4>
-              <h5>2023 - 2024</h5>
-              <p><em>NTHU, Hsinchu, TW</em></p>
-            </div><!-- Edn Resume Item -->
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /Resume Section -->
-
-    <!-- Publications Section -->
-    <section id="publications" class="resume section light-background">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Conference Papers</h2>
-      </div>
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="resume-item">
-          <p>[C1] Hsuan-Kai Liou, X. C. Zhang, Y.-T. Lai, Ching-I Huang, C. Yeh, Y. Lin, &ldquo;Promptable Open-Vocabulary UAV Event Perception for Search and Rescue,&rdquo; in <em>IEEE International Conference on Safety, Security, and Rescue Robotics (SSRR)</em>, 2026.</p>
-        </div>
-        <div class="resume-item">
-          <p>[C2] Hsuan-Kai Liou, Ching-I Huang, &ldquo;Immersive Teleoperation System for National Defense,&rdquo; in <em>CSME</em>, 2025, Paper No. CA01-1234.</p>
-        </div>
-        <div class="resume-item">
-          <p>[C3] Hsuan-Kai Liou, Ching-I Huang, &ldquo;Vision&mdash;Tactile Encoding and Quantitative Analysis of Force Signals for Contact-Rich Manipulation,&rdquo; in <em>The 4th International Conference on Theoretical and Applied Mechanics (CTAM)</em>, 2025.</p>
-        </div>
-      </div>
-    </section><!-- /Publications Section -->
-
-    <!-- Achievements Section -->
-    <section id="achievements" class="resume section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Other Achievements</h2>
-      </div>
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="resume-item">
-          <h4>Poster Award</h4>
-          <h5>2025</h5>
-          <p>21st Military Operations Research and Modeling Simulation Forum</p>
-        </div>
-      </div>
-    </section><!-- /Achievements Section -->
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-      </div><!-- End Section Title -->
-
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-5">
-
-            <div class="info-wrap">
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-                <i class="bi bi-geo-alt flex-shrink-0"></i>
-                <div>
-                  <h3>Address</h3>
-                  <p>Engineering Building 1 No.101, Section 2 Guangfu Road, Hsinchu City, Taiwan(ROC)</p>
-                </div>
-              </div><!-- End Info Item -->
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-                <i class="bi bi-telephone flex-shrink-0"></i>
-                <div>
-                  <h3>Call Us</h3>
-                  <p>+886 979-675-618</p>
-                </div>
-              </div><!-- End Info Item -->
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-                <i class="bi bi-envelope flex-shrink-0"></i>
-                <div>
-                  <h3>Email Us</h3>
-                  <p>lesterliou@gmail.com</p>
-                </div>
-              </div><!-- End Info Item -->
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3622.011701231065!2d120.99358457468531!3d24.795052847872988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3468360ce219c8ef%3A0xf3a257e4b2b1b5e0!2sEngineering%20Building%20I!5e0!3m2!1sen!2sus!4v1731173180260!5m2!1sen!2sus" frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div>
+              <dt>2025–present</dt>
+              <dd><strong>Project researcher</strong><span>National Center for High-performance Computing</span></dd>
             </div>
-          </div>
-
-
+            <div>
+              <dt>2021–2025</dt>
+              <dd><strong>Bachelor’s, Power Mechanical Engineering</strong><span>National Tsing Hua University · Electrical and Control Systems</span></dd>
+            </div>
+            <div>
+              <dt>Jul–Sep 2024</dt>
+              <dd><strong>Intern</strong><span>Taiwan Instrument Research Institute</span></dd>
+            </div>
+          </dl>
+          <h3>Recognition</h3>
+          <dl class="history">
+            <div>
+              <dt>2025</dt>
+              <dd><strong>Poster Award</strong><span>21st Military Operations Research and Modeling Simulation Forum</span></dd>
+            </div>
+          </dl>
+          <h3>Tools</h3>
+          <ul class="tool-list" aria-label="Software and programming tools">
+            <li>ROS 2</li><li>Python</li><li>MATLAB</li><li>Inventor</li><li>AutoCAD</li><li>DaVinci Resolve</li>
+          </ul>
         </div>
-
       </div>
+    </section>
 
-    </section><!-- /Contact Section -->
+    <section class="research section" id="research" aria-labelledby="research-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="research-title">Research</h2>
+        </div>
+        <div class="research-grid">
+          <article>
+            <h3>Robot perception</h3>
+            <p>Open-vocabulary perception and edge AI for UAV systems.</p>
+          </article>
+          <article>
+            <h3>Robot teleoperation</h3>
+            <p>VR and digital twins for remote robot operation.</p>
+          </article>
+          <article>
+            <h3>Robot learning interests</h3>
+            <p>Imitation learning, reinforcement learning, and sim-to-real transfer for robot manipulation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
+    <section class="publications section" id="publications" aria-labelledby="publications-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="publications-title">Publications</h2>
+        </div>
+        <div class="paper-filters" role="group" aria-label="Filter conference papers by year" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All years</button>
+          <button type="button" data-filter="2026" aria-pressed="false">2026</button>
+          <button type="button" data-filter="2025" aria-pressed="false">2025</button>
+        </div>
+        <p class="sr-only" id="publication-status" role="status"></p>
+        <ul class="paper-list">
+          <li class="paper" data-year="2026">
+            <span class="paper-year">2026</span>
+            <div>
+              <h3>Promptable Open-Vocabulary UAV Event Perception for Search and Rescue</h3>
+              <p class="authors"><strong>Hsuan-Kai Liou</strong>, X. C. Zhang, Y.-T. Lai, Ching-I Huang, C. Yeh, Y. Lin</p>
+              <p class="venue">IEEE International Conference on Safety, Security, and Rescue Robotics (SSRR)</p>
+            </div>
+          </li>
+          <li class="paper" data-year="2026">
+            <span class="paper-year">2026</span>
+            <div>
+              <h3>A Digital Twin-Enabled VR Teleoperation Framework for Smart Healthcare Robotics</h3>
+              <p class="authors"><strong>Hsuan-Kai Liou</strong>, Ming-Kun Chin, Kuang-Yu Hsi, Ching-I Huang</p>
+              <p class="venue">The 23rd International Conference on Automation Technology (Automation 2026) · Hsinchu · Paper No. 1150</p>
+            </div>
+          </li>
+          <li class="paper" data-year="2026">
+            <span class="paper-year">2026</span>
+            <div>
+              <h3>An Edge AI-Based UAV System for Aerial Vehicle Detection and Geolocation</h3>
+              <p class="authors">Bo-Kai Lai, <strong>Hsuan-Kai Liou</strong>, Ching-I Huang</p>
+              <p class="venue">CSME 2026 <span lang="zh-Hant">工程論壇</span> · Paper No. B13-006</p>
+            </div>
+          </li>
+          <li class="paper" data-year="2025">
+            <span class="paper-year">2025</span>
+            <div>
+              <h3>Immersive Teleoperation System for National Defense</h3>
+              <p class="authors"><strong>Hsuan-Kai Liou</strong>, Ching-I Huang</p>
+              <p class="venue">CSME · Paper No. CA01-1234</p>
+            </div>
+          </li>
+          <li class="paper" data-year="2025">
+            <span class="paper-year">2025</span>
+            <div>
+              <h3>Vision—Tactile Encoding and Quantitative Analysis of Force Signals for Contact-Rich Manipulation</h3>
+              <p class="authors"><strong>Hsuan-Kai Liou</strong>, Ching-I Huang</p>
+              <p class="venue">The 4th International Conference on Theoretical and Applied Mechanics (CTAM)</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
 
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="shell">
+        <div class="contact-layout">
+          <div>
+            <h2 id="contact-title">Get in touch</h2>
+            <p>National Tsing Hua University · Hsinchu, Taiwan</p>
+          </div>
+          <address class="contact-links">
+            <a class="email-link" href="mailto:lesterliou@gmail.com">lesterliou@gmail.com</a>
+            <div class="social-links">
+              <a class="button" href="https://www.instagram.com/lester_liou" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a class="button" href="https://github.com/LesterLiou" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <button class="button" type="button" disabled>LinkedIn</button>
+            </div>
+          </address>
+        </div>
+      </div>
+    </section>
   </main>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>Lester Liou <span lang="zh-Hant">劉軒愷</span></span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
 </body>
-
 </html>
